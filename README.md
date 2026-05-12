@@ -25,6 +25,3 @@ import { Button, Badge, Modal, Input, Table } from '@kenza/design-system';
 <Badge variant="success">Active</Badge>
 <Input label="Email" type="email" error="Invalid email" />
 ```
-
-## License
-MIT — Kenza Nabaghi
